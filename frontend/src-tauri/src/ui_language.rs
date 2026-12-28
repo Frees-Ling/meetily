@@ -12,7 +12,7 @@ pub fn text<'a>(english: &'a str, chinese: &'a str) -> &'a str {
 pub fn set_ui_language<R: Runtime>(app: AppHandle<R>, language: String) -> Result<(), String> {
     match language.as_str() {
         "zh-CN" => USE_CHINESE.store(true, Ordering::Relaxed),
-        "en-US" => USE_CHINESE.store(false, Ordering::Relaxed),
+        "en-US" | "it-IT" => USE_CHINESE.store(false, Ordering::Relaxed),
         _ => return Err("Unsupported UI language".to_string()),
     }
     crate::tray::update_tray_menu(&app);

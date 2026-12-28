@@ -8,6 +8,7 @@ import frFR from './locales/fr-FR.json';
 import esES from './locales/es-ES.json';
 import ptBR from './locales/pt-BR.json';
 import ruRU from './locales/ru-RU.json';
+import itIT from './locales/it-IT.json';
 
 export const UI_LOCALES = {
   'en-US': {
@@ -58,6 +59,11 @@ export const UI_LOCALES = {
   'ru-RU': {
     nativeName: 'Русский',
     resource: ruRU,
+  },
+
+  'it-IT': {
+    nativeName: 'Italiano',
+    resource: itIT,
   },
 } as const;
 
